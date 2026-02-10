@@ -15,13 +15,12 @@ const Header = () => {
   const location = useLocation();
 
   return (
-    <header className="sticky top-0 z-50 bg-background/95 backdrop-blur border-b border-border" role="banner">
+    <header className="sticky top-0 z-50 bg-background/80 backdrop-blur-md border-b border-border/50" role="banner">
       <div className="section-container flex items-center justify-between h-16">
-        <Link to="/" className="text-lg font-bold text-foreground tracking-tight" aria-label="Home">
+        <Link to="/" className="text-lg font-bold text-foreground tracking-tight font-heading" aria-label="Home">
           Gikuma Carol Nyambura
         </Link>
 
-        {/* Desktop nav */}
         <nav className="hidden md:flex gap-6" aria-label="Main navigation">
           {navLinks.map((link) => (
             <Link
@@ -36,7 +35,6 @@ const Header = () => {
           ))}
         </nav>
 
-        {/* Mobile toggle */}
         <button
           className="md:hidden p-2 text-foreground"
           onClick={() => setMobileOpen(!mobileOpen)}
@@ -47,9 +45,8 @@ const Header = () => {
         </button>
       </div>
 
-      {/* Mobile nav */}
       {mobileOpen && (
-        <nav className="md:hidden border-t border-border bg-background" aria-label="Mobile navigation">
+        <nav className="md:hidden border-t border-border/50 bg-background/95 backdrop-blur-md" aria-label="Mobile navigation">
           <div className="section-container py-4 flex flex-col gap-3">
             {navLinks.map((link) => (
               <Link

@@ -41,7 +41,7 @@ export const projects: Project[] = [
 const Projects = () => (
   <Layout>
     <section className="section-container py-16 md:py-24">
-      <h1 className="text-3xl md:text-4xl font-bold text-foreground mb-4">Projects</h1>
+      <h1 className="text-3xl md:text-4xl font-bold text-foreground mb-4 font-heading">Projects</h1>
       <p className="text-muted-foreground mb-12 max-w-2xl">
         Real-world applications demonstrating backend architecture, database design, and system integration.
       </p>
@@ -50,10 +50,9 @@ const Projects = () => (
         {projects.map((project) => (
           <article
             key={project.slug}
-            className="group rounded-xl border border-border bg-card/40 overflow-hidden hover:shadow-md transition-shadow"
+            className="group rounded-xl border border-border/50 bg-card overflow-hidden transition-all duration-300 hover:shadow-[0_0_30px_rgba(6,182,212,0.1)] hover:border-primary/30"
           >
-            {/* Thumbnail placeholder */}
-            <div className="aspect-video bg-secondary/60 flex items-center justify-center">
+            <div className="aspect-video bg-muted flex items-center justify-center">
               <span className="text-muted-foreground text-sm">Project Preview</span>
             </div>
 
@@ -62,7 +61,7 @@ const Projects = () => (
                 <span className="text-xs font-semibold text-primary">{project.year}</span>
                 <span className="text-xs text-muted-foreground">{project.role}</span>
               </div>
-              <h2 className="text-xl font-bold text-foreground group-hover:text-primary transition-colors">
+              <h2 className="text-xl font-bold text-foreground group-hover:text-primary transition-colors font-heading">
                 {project.title}
               </h2>
               <p className="text-sm text-muted-foreground">{project.summary}</p>

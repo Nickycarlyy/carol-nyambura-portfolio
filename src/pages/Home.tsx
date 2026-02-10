@@ -5,16 +5,18 @@ import Layout from "@/components/Layout";
 
 const Home = () => (
   <Layout>
-    <section className="section-container py-16 md:py-24" aria-label="Hero">
+    <section className="section-container py-16 md:py-24 relative" aria-label="Hero">
+      {/* Subtle radial gradient background */}
+      <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_80%_60%_at_50%_-10%,hsl(var(--color-accent)/0.12),transparent)]" />
+
       <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-        {/* Text first on mobile */}
         <div className="order-2 md:order-1 animate-fade-in">
-          <h1 className="text-3xl md:text-5xl font-bold text-foreground leading-tight mb-6">
-            Backend-Focused Web Developer Building Structured, Scalable Systems
+          <h1 className="text-3xl md:text-5xl font-bold text-foreground leading-tight mb-6 font-heading">
+            Backend-Focused Developer{" "}
+            <span className="text-primary">Engineering Scalable Systems</span>
           </h1>
           <p className="text-lg text-muted-foreground mb-8 max-w-lg">
-            Computer Science student specializing in Django, PostgreSQL, and full-stack integration. 
-            Crafting reliable backend architectures that power real-world applications.
+            Computer Science student building structured Django and PostgreSQL applications.
           </p>
           <div className="flex flex-wrap gap-4">
             <Link to="/projects" className="btn-cta inline-flex items-center gap-2">
@@ -26,9 +28,8 @@ const Home = () => (
           </div>
         </div>
 
-        {/* Profile image */}
         <div className="order-1 md:order-2 flex justify-center animate-fade-in" style={{ animationDelay: "0.2s" }}>
-          <div className="w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-secondary shadow-lg">
+          <div className="w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden ring-4 ring-accent/40 shadow-[0_0_40px_rgba(124,58,237,0.2)] animate-glow-pulse">
             <img
               src={profileImage}
               alt="Portrait of Gikuma Carol Nyambura"
@@ -41,15 +42,15 @@ const Home = () => (
     </section>
 
     {/* Quick highlights */}
-    <section className="bg-secondary/40 py-16" aria-label="Highlights">
+    <section className="bg-card py-16" aria-label="Highlights">
       <div className="section-container grid grid-cols-1 sm:grid-cols-3 gap-8 text-center">
         {[
           { stat: "3+", label: "Projects Built" },
           { stat: "Django", label: "Primary Framework" },
           { stat: "PostgreSQL", label: "Database Expertise" },
         ].map((item) => (
-          <div key={item.label} className="p-6">
-            <p className="text-3xl font-bold text-primary mb-2">{item.stat}</p>
+          <div key={item.label} className="p-6 rounded-xl border border-border/50 bg-background/50">
+            <p className="text-3xl font-bold text-primary mb-2 font-heading">{item.stat}</p>
             <p className="text-muted-foreground">{item.label}</p>
           </div>
         ))}

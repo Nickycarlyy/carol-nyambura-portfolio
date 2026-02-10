@@ -56,7 +56,7 @@ const CaseStudy = () => {
     return (
       <Layout>
         <div className="section-container py-24 text-center">
-          <h1 className="text-2xl font-bold mb-4">Project not found</h1>
+          <h1 className="text-2xl font-bold mb-4 font-heading">Project not found</h1>
           <Link to="/projects" className="text-primary hover:underline">← Back to Projects</Link>
         </div>
       </Layout>
@@ -70,8 +70,7 @@ const CaseStudy = () => {
           <ArrowLeft size={14} /> Back to Projects
         </Link>
 
-        {/* Hero */}
-        <div className="aspect-video bg-secondary/60 rounded-xl mb-8 flex items-center justify-center">
+        <div className="aspect-video bg-card rounded-xl mb-8 flex items-center justify-center border border-border/50">
           <span className="text-muted-foreground">Project Hero Image</span>
         </div>
 
@@ -81,7 +80,7 @@ const CaseStudy = () => {
           <span className="text-sm text-muted-foreground">{study.role}</span>
         </div>
 
-        <h1 className="text-3xl md:text-4xl font-bold text-foreground mb-6">{study.title}</h1>
+        <h1 className="text-3xl md:text-4xl font-bold text-foreground mb-6 font-heading">{study.title}</h1>
 
         <div className="flex flex-wrap gap-2 mb-10">
           {study.stack.map((tech) => (
@@ -90,33 +89,31 @@ const CaseStudy = () => {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
-          <div>
-            <h2 className="text-xl font-bold text-foreground mb-3">Problem</h2>
+          <div className="bg-card rounded-xl p-6 border border-border/50">
+            <h2 className="text-xl font-bold text-foreground mb-3 font-heading">Problem</h2>
             <p className="text-muted-foreground leading-relaxed">{study.problem}</p>
           </div>
-          <div>
-            <h2 className="text-xl font-bold text-foreground mb-3">Solution</h2>
+          <div className="bg-card rounded-xl p-6 border border-border/50">
+            <h2 className="text-xl font-bold text-foreground mb-3 font-heading">Solution</h2>
             <p className="text-muted-foreground leading-relaxed">{study.solution}</p>
           </div>
-          <div>
-            <h2 className="text-xl font-bold text-foreground mb-3">Architecture</h2>
+          <div className="bg-card rounded-xl p-6 border border-border/50">
+            <h2 className="text-xl font-bold text-foreground mb-3 font-heading">Architecture</h2>
             <p className="text-muted-foreground leading-relaxed">{study.architecture}</p>
           </div>
         </div>
 
-        {/* Screenshots placeholder */}
         <section className="mb-12">
-          <h2 className="text-xl font-bold text-foreground mb-4">Screenshots</h2>
+          <h2 className="text-xl font-bold text-foreground mb-4 font-heading">Screenshots</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {[1, 2].map((i) => (
-              <div key={i} className="aspect-video bg-secondary/40 rounded-lg flex items-center justify-center">
+              <div key={i} className="aspect-video bg-card rounded-lg flex items-center justify-center border border-border/50">
                 <span className="text-sm text-muted-foreground">Screenshot {i}</span>
               </div>
             ))}
           </div>
         </section>
 
-        {/* Links */}
         <div className="flex flex-wrap gap-4">
           <a href={study.demoUrl} target="_blank" rel="noopener noreferrer" className="btn-cta inline-flex items-center gap-2">
             <ExternalLink size={16} /> Live Demo
