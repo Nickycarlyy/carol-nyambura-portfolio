@@ -83,8 +83,8 @@ export default {
           to: { opacity: "1", transform: "translateY(0)" },
         },
         "glow-pulse": {
-          "0%, 100%": { boxShadow: "0 0 20px rgba(45, 212, 191, 0.15)" },
-          "50%": { boxShadow: "0 0 30px rgba(45, 212, 191, 0.3)" },
+          "0%, 100%": { boxShadow: "0 0 20px rgba(16, 185, 129, 0.15)" },
+          "50%": { boxShadow: "0 0 30px rgba(16, 185, 129, 0.3)" },
         },
       },
       animation: {
