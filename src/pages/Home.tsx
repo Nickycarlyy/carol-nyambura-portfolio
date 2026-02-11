@@ -33,7 +33,7 @@ const Home = () => (
             <img
               src={profileImage}
               alt="Portrait of Gikuma Carol Nyambura"
-              className="w-full h-full object-cover"
+              className="w-full h-full object-cover object-top"
               loading="eager"
             />
           </div>
