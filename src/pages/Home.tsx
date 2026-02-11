@@ -7,7 +7,7 @@ const Home = () => (
   <Layout>
     <section className="section-container py-16 md:py-24 relative" aria-label="Hero">
       {/* Subtle radial gradient background */}
-      <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_80%_60%_at_50%_-10%,hsl(var(--color-accent)/0.12),transparent)]" />
+      <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_80%_60%_at_50%_-10%,hsl(25_100%_50%/0.12),transparent)]" />
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
         <div className="order-2 md:order-1 animate-fade-in">
@@ -29,7 +29,7 @@ const Home = () => (
         </div>
 
         <div className="order-1 md:order-2 flex justify-center animate-fade-in" style={{ animationDelay: "0.2s" }}>
-          <div className="w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden ring-4 ring-accent/40 shadow-[0_0_40px_rgba(124,58,237,0.2)] animate-glow-pulse">
+          <div className="w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden ring-4 ring-accent/40 shadow-[0_0_40px_rgba(255,107,0,0.2)] animate-glow-pulse">
             <img
               src={profileImage}
               alt="Portrait of Gikuma Carol Nyambura"
