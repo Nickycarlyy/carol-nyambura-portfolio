@@ -13,9 +13,20 @@ const caseStudies: Record<string, {
   demoUrl: string;
   repoUrl: string;
 }> = {
+  "Bird Species Site": {
+  title: "Bird Species Site",
+  year: "2024",
+  role: "Full-Stack Developer",
+  stack: ["Django", "React", "PostgreSQL", "REST"],
+  problem: "Bird enthusiasts and researchers lacked an organized platform to easily explore, search, and learn about various bird species with images, habitats, and behaviors in one place.",
+  solution: "Built a full-stack web application that allows users to browse, search, and filter bird species. Each species has a detailed profile with images, habitat info, and behavioral descriptions. The backend serves data via REST APIs connected to PostgreSQL, and the frontend displays content dynamically using React.",
+  architecture: "The backend is built with Django and PostgreSQL, exposing REST APIs for species data. The frontend uses React to fetch and render this data, with search and filter functionalities implemented in the client. Images and species information are stored in the database and served efficiently.",
+  demoUrl: "#",
+  repoUrl: "https://github.com/gikumacarol/bird-species-site",
+},
   "journey-junction": {
     title: "Journey Junction — Travel Booking Platform",
-    year: "2023",
+    year: "2025",
     role: "Backend Developer",
     stack: ["Django", "PostgreSQL", "React", "REST API"],
     problem: "Travel agencies needed a centralized system that could handle bookings across multiple roles — administrators, agents, and customers — with data integrity across thousands of concurrent transactions.",
@@ -26,7 +37,7 @@ const caseStudies: Record<string, {
   },
   "faith-church-app": {
     title: "Faith Church App — Community Backend",
-    year: "2022",
+    year: "2025 - 2026",
     role: "Backend Developer",
     stack: ["Django", "PostgreSQL", "Admin Dashboard"],
     problem: "A local church community needed a digital system to manage members, events, and communications, replacing manual spreadsheets and paper records.",
@@ -35,17 +46,7 @@ const caseStudies: Record<string, {
     demoUrl: "#",
     repoUrl: "https://github.com/gikumacarol/faith-church-backend",
   },
-  "affiliate-tracking": {
-    title: "Affiliate Tracking System",
-    year: "2024",
-    role: "Full-Stack Developer",
-    stack: ["JavaScript", "Chrome APIs", "PostgreSQL", "REST"],
-    problem: "Online marketers lacked a lightweight, browser-integrated tool to track affiliate link clicks, attribute conversions, and calculate commissions without relying on expensive third-party platforms.",
-    solution: "Created a Chrome extension that intercepts and tags affiliate links with unique tracking parameters. A companion backend receives click and conversion events, stores them in PostgreSQL, and computes real-time commission reports accessible via a simple dashboard.",
-    architecture: "The Chrome extension uses content scripts and background service workers to detect and tag links. Events are sent to a REST API backend built with Node.js/Express, persisted in PostgreSQL with tables for affiliates, clicks, conversions, and commissions. Commission calculation runs as a scheduled database function.",
-    demoUrl: "#",
-    repoUrl: "https://github.com/gikumacarol/affiliate-tracker",
-  },
+
 };
 
 const CaseStudy = () => {

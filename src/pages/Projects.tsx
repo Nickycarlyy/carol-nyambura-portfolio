@@ -12,30 +12,32 @@ export interface Project {
 }
 
 export const projects: Project[] = [
+    {
+    slug: "faith-church-Cross Platform App",
+    title: "Faith Church App ",
+    year: "2025 - 2026",
+    role: "Full Stack Developer",
+    summary: "A church community app  with CRUD operations, admin dashboard, and structured data models.",
+    stack: ["Django", "PostgreSQL", "Admin Dashboard", "Flutter"],
+  },
   {
     slug: "journey-junction",
     title: "Journey Junction",
-    year: "2023",
+    year: "2025",
     role: "Backend Developer",
     summary: "A travel booking web application with multi-role authentication, booking management, and relational schema design.",
     stack: ["Django", "PostgreSQL", "React", "REST API"],
   },
-  {
-    slug: "faith-church-app",
-    title: "Faith Church App — Backend",
-    year: "2022",
-    role: "Backend Developer",
-    summary: "A church community backend system with CRUD operations, admin dashboard, and structured data models.",
-    stack: ["Django", "PostgreSQL", "Admin Dashboard"],
-  },
-  {
-    slug: "affiliate-tracking",
-    title: "Affiliate Tracking System",
-    year: "2024",
-    role: "Full-Stack Developer",
-    summary: "A Chrome extension-based affiliate tracking tool with commission logic and backend endpoint design.",
-    stack: ["JavaScript", "Chrome APIs", "PostgreSQL", "REST"],
-  },
+
+{
+  slug: "bird-species-site",
+  title: "Bird Species Site",
+  year: "2024",
+  role: "Full-Stack Developer",
+  summary: "A full-stack web application showcasing various bird species, with searchable profiles, images, habitats, and behavioral information.",
+  stack: ["Django", "React", "PostgreSQL", "REST"],
+},
+
 ];
 
 const Projects = () => (

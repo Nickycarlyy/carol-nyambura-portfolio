@@ -3,7 +3,7 @@ import Layout from "@/components/Layout";
 const skillGroups = [
   {
     category: "Backend",
-    skills: ["Python", "Django", "REST Principles", "Database Schema Design", "CRUD Operations"],
+    skills: ["Python", "Django", "REST Principles", "Database Schema Design", "CRUD Operations", "Containerization(Docker)", "Redis", "Celery"],
   },
   {
     category: "Frontend",

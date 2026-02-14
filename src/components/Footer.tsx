@@ -7,7 +7,7 @@ const Footer = () => (
       <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
         <div>
           <h3 className="font-bold text-lg mb-3 text-foreground font-heading">Gikuma Carol Nyambura</h3>
-          <p className="text-sm text-muted-foreground">Backend-focused web developer building structured, scalable systems.</p>
+          <p className="text-sm text-muted-foreground">Full-Stack developer building structured, scalable systems.</p>
         </div>
 
         <div>

@@ -2,10 +2,10 @@ import Layout from "@/components/Layout";
 import { Download, Calendar } from "lucide-react";
 
 const milestones = [
-  { year: "2021", title: "Started BSc Computer Science", desc: "Began formal studies in computer science fundamentals." },
-  { year: "2022", title: "First Django Project", desc: "Built Faith Church App backend with CRUD operations and admin dashboard." },
-  { year: "2023", title: "Journey Junction", desc: "Developed a full travel booking platform with multi-role authentication and PostgreSQL." },
-  { year: "2024", title: "Affiliate Tracking System", desc: "Created a Chrome extension-based affiliate tracking system with commission logic." },
+  { year: "2023", title: "Started BSc Computer Science", desc: "Began formal studies in computer science fundamentals." },
+  { year: "2024", title: "First Django Project", desc: "Built a full-stack web application showcasing various bird species, including searchable species profiles, images, habitats, and behaviors.." },
+  { year: "2025", title: "Journey Junction", desc: "Developed a full travel booking platform with multi-role authentication and PostgreSQL." },
+  { year: "2025 - 2026", title: "Cross-Platform Church App", desc: "Built Faith Church App  with Flutter, CRUD operations and admin dashboard." },
 ];
 
 const About = () => (
@@ -22,9 +22,9 @@ const About = () => (
           <p className="text-muted-foreground leading-relaxed">
             My work centres on designing robust database schemas, building RESTful APIs, and creating 
             maintainable server-side architectures. I've applied these skills across multiple projects 
-            including <strong className="text-foreground">Journey Junction</strong> (a travel booking platform), the 
-            <strong className="text-foreground"> Faith Church App</strong> (a community management backend), and an 
-            <strong className="text-foreground"> Affiliate Tracking System</strong> (browser extension with commission logic).
+            including <strong className="text-foreground">Journey Junction Web Application </strong> (a travel booking platform), the 
+            <strong className="text-foreground"> Faith Church App</strong> (a community management backend), and a 
+            <strong className="text-foreground"> Bird Species Website</strong> (a web application showcasing various bird species).
           </p>
           <p className="text-muted-foreground leading-relaxed">
             I thrive at the intersection of clean code and practical problem-solving — turning complex 

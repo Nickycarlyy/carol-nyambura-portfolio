@@ -12,7 +12,7 @@ const Home = () => (
       <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
         <div className="order-2 md:order-1 animate-fade-in">
           <h1 className="text-3xl md:text-5xl font-bold text-foreground leading-tight mb-6 font-heading">
-            Backend-Focused Developer{" "}
+            Full-Stack Developer{" "}
             <span className="text-primary">Engineering Scalable Systems</span>
           </h1>
           <p className="text-lg text-muted-foreground mb-8 max-w-lg">
